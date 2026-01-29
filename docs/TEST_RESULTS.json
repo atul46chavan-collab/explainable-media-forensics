@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-01-24 19:43:18",
+  "total_tests": 11,
+  "passed": 5,
+  "failed": 6,
+  "pass_rate": 45.45454545454545,
+  "results": [
+    {
+      "test": "Test 1.1: Model Loading",
+      "passed": true,
+      "message": "Model loaded: 5.84MB"
+    },
+    {
+      "test": "Test 1.2: Feature Extraction",
+      "passed": false,
+      "message": "OpenCV(4.13.0) :-1: error: (-5:Bad argument) in function 'imread'\n> Overload resolution failed:\n>  - Expected 'filename' to be a str or path-like object\n>  - Expected 'filename' to be a str or path-like object\n>  - Expected 'filename' to be a str or path-like object\n"
+    },
+    {
+      "test": "Test 1.3: Model Structure",
+      "passed": true,
+      "message": "200 estimators, 26 features, importance scores available"
+    },
+    {
+      "test": "Test 2.1: Image Prediction",
+      "passed": true,
+      "message": "Prediction: FAKE (82.50%) in 270.6ms"
+    },
+    {
+      "test": "Test 2.2: Batch Prediction",
+      "passed": true,
+      "message": "Predicted 5 images successfully"
+    },
+    {
+      "test": "Test 2.3: Prediction with Explanation",
+      "passed": false,
+      "message": "Missing contributing_factors"
+    },
+    {
+      "test": "Test 3.1: Explainer Initialization",
+      "passed": true,
+      "message": "ForensicExplainer ready"
+    },
+    {
+      "test": "Test 3.2: Generate Explanation",
+      "passed": false,
+      "message": "Missing factors"
+    },
+    {
+      "test": "Test 3.3: Confidence Mapping",
+      "passed": false,
+      "message": "'confidence_level'"
+    },
+    {
+      "test": "Test 4.1: Image Report Generation",
+      "passed": false,
+      "message": "Missing media info"
+    },
+    {
+      "test": "Test 9.1: Prediction Speed",
+      "passed": false,
+      "message": "Prediction too slow: 0.264s"
+    }
+  ]
+}
